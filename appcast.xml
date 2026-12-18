@@ -3,6 +3,25 @@
     <channel>
         <title>PDFBoy</title>
         <item>
+            <title>1.1.2</title>
+            <pubDate>Fri, 18 Dec 2026 23:31:56 +0700</pubDate>
+            <sparkle:version>11</sparkle:version>
+            <sparkle:shortVersionString>1.1.2</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<!DOCTYPE html>
+<html><head><meta charset="utf-8"><style>
+body { font: 13px -apple-system, sans-serif; line-height: 1.45; margin: 12px 16px; }
+</style></head><body>
+<ul>
+<li><b>New:</b> Report a Problem… in the Help menu and a new Support tab in Settings send bug reports, ideas and questions with screenshots straight to Monokern support.</li>
+<li><b>New:</b> Help menu: PDFBoy Manual and What's New in PDFBoy open the manual and changelog on monokern.app.</li>
+<li><b>Improved:</b> “Lost your key?” opens the Monokern licence portal, where you can see your keys and Macs.</li>
+</ul>
+</body></html>
+]]></description>
+            <enclosure url="https://github.com/halebop17/pdfboy-releases/releases/download/v1.1.2/PDFBoy-1.1.2.dmg" length="5908139" type="application/octet-stream" sparkle:edSignature="SUwgTITdXGYXSv6iIEJ82oK6TFrcoVySdh349c157d2HvIBphRLDLFI3INHp4YiaijpWyNkuf45zSI3rnVTVBA=="/>
+        </item>
+        <item>
             <title>1.1.1</title>
             <pubDate>Mon, 14 Dec 2026 00:29:03 +0700</pubDate>
             <sparkle:version>10</sparkle:version>
@@ -31,46 +50,6 @@ body { font: 13px -apple-system, sans-serif; line-height: 1.45; margin: 12px 16p
 </body></html>
 ]]></description>
             <enclosure url="https://github.com/halebop17/pdfboy-releases/releases/download/v1.1.0/PDFBoy-1.1.0.dmg" length="5592349" type="application/octet-stream" sparkle:edSignature="sW46o8cxA9AsFCSas6eQHHr31a/Yb7YAVT0HPe97BnoiUNq8UY9MrLY4wWLcZBj4PKtjO7DV8FDdSrM2sIqBBQ=="/>
-        </item>
-        <item>
-            <title>1.0.1</title>
-            <pubDate>Tue, 17 Nov 2026 00:55:51 +0700</pubDate>
-            <sparkle:version>8</sparkle:version>
-            <sparkle:shortVersionString>1.0.1</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<!DOCTYPE html>
-<html><head><meta charset="utf-8"><style>
-body { font: 13px -apple-system, sans-serif; line-height: 1.45; margin: 12px 16px; }
-ul { padding-left: 18px; margin: 4px 0 10px; }
-p { margin: 10px 0 4px; }
-</style></head><body>
-<p>PDFBoy 1.0 is here, with a whole new tool: <b>Mark up</b>.</p>
-<p><b>Mark up</b> (⇧⌘A)</p>
-<ul>
-<li>Draw with a pen that follows your pressure. Sketch a rough line, arrow, box or circle and it turns into a clean shape.</li>
-<li>Shapes: lines, arrows, boxes, ovals, speech bubbles, stars, a loupe and a mask.</li>
-<li>Highlight, underline and strike through text. Add notes, text boxes and callouts. Quick stamps: ✓ ✕ ●, today’s date (also in the Buddhist era) and your initials.</li>
-<li>Whiteout: cover a value in the paper’s own colour and type the new one in the same font.</li>
-<li>Redact: black out text for real. When you save, it’s gone from the file, not just covered.</li>
-<li>Select Area copies any part of a page as a picture.</li>
-<li>“Your marks” in the corner lists everything you added.</li>
-</ul>
-<p><b>Saving</b></p>
-<ul>
-<li>Keep editable: your drawings, shapes, highlights and text stay changeable in Preview and other apps. Or flatten them into the page, as before.</li>
-<li>Marks made in other apps can now be moved, restyled and deleted in PDFBoy.</li>
-</ul>
-<p><b>Signing</b></p>
-<ul>
-<li>Draw your signature with the trackpad, a mouse or a pen tablet, or sign on your iPhone or iPad.</li>
-</ul>
-<p><b>Trial and licence</b></p>
-<ul>
-<li>PDFBoy is free to try for 14 days. After that, opening, filling and marking up stay free, and a licence unlocks saving and exporting. Settings ▸ Licence.</li>
-</ul>
-</body></html>
-]]></description>
-            <enclosure url="https://github.com/halebop17/pdfboy-releases/releases/download/v1.0.1/PDFBoy-1.0.1.dmg" length="5393092" type="application/octet-stream" sparkle:edSignature="NCicZ8peY40VQqJTWSGaZAXKJBf0ra/oPBSccqTV/lyggW83x0vwi7rTix/l6c92SZGUrCiyWBHOy8/h5yZHAA=="/>
         </item>
     </channel>
 </rss>
