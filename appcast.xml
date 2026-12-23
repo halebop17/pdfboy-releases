@@ -3,6 +3,55 @@
     <channel>
         <title>PDFBoy</title>
         <item>
+            <title>1.2.0</title>
+            <pubDate>Wed, 23 Dec 2026 01:25:22 +0700</pubDate>
+            <sparkle:version>12</sparkle:version>
+            <sparkle:shortVersionString>1.2.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<!DOCTYPE html>
+<html><head><meta charset="utf-8"><style>
+body { font: 13px -apple-system, sans-serif; line-height: 1.45; margin: 12px 16px; }
+ul { padding-left: 18px; margin: 4px 0 10px; }
+p { margin: 10px 0 4px; }
+</style></head><body>
+<p>PDFBoy 1.2 is a big round of fixes. The most important ones are about what ends up in the PDFs you save.</p>
+<p><b>Redaction</b></p>
+<ul>
+<li>Redacted text now goes from the whole file: also from hidden form fields, comments, links, bookmarks and attached files. PDFBoy checks the finished file and saves nothing if something is left.</li>
+<li>Redaction works on PDFs that restrict changes, and on turned pages. In earlier versions, blacked-out text could stay readable in some of these files. If you shared a redacted PDF that was turned, protected or had attachments, please redact the original again with 1.2.</li>
+</ul>
+<p><b>Saving</b></p>
+<ul>
+<li>Fillable forms stay fillable in other apps, and radio buttons and lists keep their values.</li>
+<li>Comments from other people, links, bookmarks, page numbers and attachments stay in the saved copy.</li>
+<li>Text in saved PDFs can be searched and copied correctly, also in Turkish, Russian and other languages.</li>
+<li>Signatures and whiteout placed on a form field are no longer hidden behind it.</li>
+<li>Quitting waits until a PDF is saved.</li>
+</ul>
+<p><b>Filling and signing</b></p>
+<ul>
+<li>PDFBoy finds more blanks, reads their labels better and shows the first pages’ blanks while it reads the rest.</li>
+<li>Your details are no longer suggested in someone else’s part of a form, such as a guarantor, landlord or child.</li>
+<li>Your date of birth is now picked from a calendar field in Settings ▸ Profile, so day and month can’t be mixed up. Please check yours once.</li>
+<li>Signatures go on your line, not on the officer’s or landlord’s.</li>
+<li>Your passport number and tax ID are kept in the Keychain.</li>
+</ul>
+<p><b>Your work</b></p>
+<ul>
+<li>Work kept between sessions is safer: a damaged file is set aside, never overwritten, and copies of the same form keep separate work.</li>
+<li>Choices in lists and pop-ups are kept too, and undo is more reliable.</li>
+</ul>
+<p><b>Faster and clearer</b></p>
+<ul>
+<li>Searching and typing in long PDFs no longer stall.</li>
+<li>To Markdown leaves out text under whiteout and loses less text from scans and columns.</li>
+<li>Clearer messages throughout.</li>
+</ul>
+</body></html>
+]]></description>
+            <enclosure url="https://github.com/halebop17/pdfboy-releases/releases/download/v1.2.0/PDFBoy-1.2.0.dmg" length="7035643" type="application/octet-stream" sparkle:edSignature="wZFgfo73v3ETomvHVXhOq44XiSUC72SbH3TlTHNMdjpvoeAiHGZ3NA/mRVKD4PcSeFpy2khnx9bx/S/kyxkDCA=="/>
+        </item>
+        <item>
             <title>1.1.2</title>
             <pubDate>Fri, 18 Dec 2026 23:31:56 +0700</pubDate>
             <sparkle:version>11</sparkle:version>
@@ -35,21 +84,6 @@ body { font: 13px -apple-system, sans-serif; line-height: 1.45; margin: 12px 16p
 </body></html>
 ]]></description>
             <enclosure url="https://github.com/halebop17/pdfboy-releases/releases/download/v1.1.1/PDFBoy-1.1.1.dmg" length="5596868" type="application/octet-stream" sparkle:edSignature="Ekb84PcIOcBfatfZfBm8v4U/jOmEy/617CjGC6guCG0U2ad+NilFOO79H9GDEMN+cKhXfcu+0wI3zcM+0B2KAA=="/>
-        </item>
-        <item>
-            <title>1.1.0</title>
-            <pubDate>Sun, 13 Dec 2026 12:44:20 +0700</pubDate>
-            <sparkle:version>9</sparkle:version>
-            <sparkle:shortVersionString>1.1.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<!DOCTYPE html>
-<html><head><meta charset="utf-8"><style>
-body { font: 13px -apple-system, sans-serif; line-height: 1.45; margin: 12px 16px; }
-</style></head><body>
-<p>Improved licence activation.</p>
-</body></html>
-]]></description>
-            <enclosure url="https://github.com/halebop17/pdfboy-releases/releases/download/v1.1.0/PDFBoy-1.1.0.dmg" length="5592349" type="application/octet-stream" sparkle:edSignature="sW46o8cxA9AsFCSas6eQHHr31a/Yb7YAVT0HPe97BnoiUNq8UY9MrLY4wWLcZBj4PKtjO7DV8FDdSrM2sIqBBQ=="/>
         </item>
     </channel>
 </rss>
